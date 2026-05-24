@@ -69,8 +69,6 @@ fun Greeting(modifier: Modifier = Modifier) {
             Spacer(modifier = Modifier.width(8.dp))
             ButtonCal({expr+="sqrt("},text="sqrt",Color.White,Color(0xFFF44336))
             ButtonCal({expr+="-"},text="-",Color.White,Color(0xFFF44336))
-            Spacer(modifier = Modifier.width(8.dp))
-            ButtonCal({expr=eval(expr)},text="=",Color.White,Color(0xFF00BCD4))
 
 
         }
